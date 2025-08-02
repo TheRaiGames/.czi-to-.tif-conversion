@@ -1,0 +1,33 @@
+====================================================
+        CZI to TIF Converter - Quick Start Guide
+====================================================
+
+1. FIRST TIME SETUP:
+   - Double-click "run_converter.bat"
+   - Wait for dependencies to install (requires internet)
+
+2. TO CONVERT FILES:
+   - Double-click "run_converter.bat"
+   - Select folder with .czi files
+   - Select output folder for .tif files
+   - Click "Convert CZI to TIF"
+
+3. TO TEST YOUR SETUP:
+   - Double-click "test_setup.bat"
+   - Check if all tests pass
+
+4. TROUBLESHOOTING:
+   - If Python not found: Install from python.org
+   - If packages fail: Run as administrator
+   - If conversion fails: Check log in application
+
+====================================================
+Files in this package:
+- run_converter.bat     : Main application launcher
+- test_setup.bat        : Test your installation
+- czi_to_tif_converter.py : Main conversion program
+- requirements.txt      : Required packages
+- README.md            : Detailed documentation
+====================================================
+
+Need help? See README.md for detailed instructions.
