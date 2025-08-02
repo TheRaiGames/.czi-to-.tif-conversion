@@ -1,0 +1,4 @@
+# CZI to TIF Converter Dependencies
+czifile>=2019.7.2
+tifffile>=2023.4.12
+numpy>=1.21.0
